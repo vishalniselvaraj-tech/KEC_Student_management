@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "shalini",
+    "age": 18,
+    "email": "vishalinis.25bir@kongu.edu"
+  },
+  {
+    "id": 2,
+    "name": "priya",
+    "age": 20,
+    "email": "priya@gamil.com"
+  },
+  {
+    "id": 3,
+    "name": "kumaran",
+    "age": 20,
+    "email": "kumaran@gamail.com"
+  }
+]
